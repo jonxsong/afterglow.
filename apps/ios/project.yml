@@ -22,7 +22,7 @@ targets:
       base:
         INFOPLIST_FILE: Afterglow/Info.plist
         PRODUCT_BUNDLE_IDENTIFIER: dev.jonzhang.afterglow
-        MARKETING_VERSION: "1.0"
+        MARKETING_VERSION: "1.0.1"
         CURRENT_PROJECT_VERSION: "1"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         TARGETED_DEVICE_FAMILY: "1"
@@ -44,7 +44,7 @@ targets:
         PRODUCT_MODULE_NAME: Afterglow
         INFOPLIST_FILE: Afterglow/MacInfo.plist
         PRODUCT_BUNDLE_IDENTIFIER: dev.jonzhang.afterglow
-        MARKETING_VERSION: "1.0"
+        MARKETING_VERSION: "1.0.1"
         CURRENT_PROJECT_VERSION: "1"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         CODE_SIGN_ENTITLEMENTS: Afterglow/MacApp.entitlements

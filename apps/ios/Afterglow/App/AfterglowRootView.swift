@@ -39,6 +39,7 @@ struct AfterglowRootView: View {
                 .transition(.opacity)
             }
         }
+        .disabled(isShowingOpening)
         .allowsHitTesting(!isShowingOpening)
         .accessibilityHidden(isShowingOpening)
         .overlay {

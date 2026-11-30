@@ -70,7 +70,7 @@ To share a city, choose **Change location** in Tonight’s Forecast, then select
 
 ## Afterglow on iPhone and Mac
 
-The [public website](https://afterglow.jonzhang.dev/) is available now. The SwiftUI apps for iPhone and Mac are in this repository and pending public distribution. Both use the same production forecast API and work without sign-in.
+Afterglow is available on the [web](https://afterglow.jonzhang.dev/) and in the U.S. [App Store for iPhone and Mac](https://apps.apple.com/us/app/afterglow-sunset-forecast/id6836620328?uo=4). Both use the same production forecast API and work without sign-in.
 
 Choose a city or use approximate device location through Core Location. The apps keep a same-day forecast on the device for outages. Photo comparison runs on-device, using Apple Vision to help mask foreground subjects and perceptual color distance to compare the palettes. Choose a photo from your library on iPhone or open an image file on Mac.
 

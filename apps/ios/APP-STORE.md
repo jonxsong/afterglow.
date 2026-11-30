@@ -29,6 +29,10 @@ Find the best time to catch the evening sky. Pick a city or use your current loc
 
 After sunset, choose a photo from Finder and compare its colors with the forecast. The comparison runs on your Mac. No sign-in is needed.
 
+### What's New in 1.0.1
+
+Home now shows tonight’s best viewing window for your saved city. Watch the sky settle into sunset with colors from the forecast, then open the full forecast for more detail. The opening animation moves at a gentler pace, and you can tap the Afterglow logo to return Home.
+
 ### App Review notes
 
 On first launch, wait for the opening animation to finish or tap **Skip**. From Home, tap **Choose a location**, search for San Francisco, and select it to open the forecast. On later launches, tap **View forecast** for the saved city. Drag **Time around sunset** to see the sky change, choose another date under **The week ahead**, or use **Compare a sunset photo** to select an image from Photos on iPhone or Finder on Mac. Manual city search works without location permission and there are no reviewer credentials.
