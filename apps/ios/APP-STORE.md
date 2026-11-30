@@ -4,7 +4,7 @@
 
 | Field | Draft |
 | --- | --- |
-| Name | Afterglow: Sunset Forecast |
+| Name | afterglow. |
 | Subtitle | View your Golden Hour |
 | Primary category | Weather |
 | Bundle identifier | `dev.jonzhang.afterglow` |
