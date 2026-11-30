@@ -17,6 +17,10 @@ Afterglow predicts the evening palette from live atmospheric data and lets you c
 
 [**Open Afterglow ↗**](https://afterglow.jonzhang.dev/) · [iPhone & Mac](#afterglow-on-iphone-and-mac) · [Architecture](#architecture) · [Quick start](#quick-start) · [API](#api-surface)
 
+<a href="https://apps.apple.com/us/app/id6836620328"><img src="./docs/iphone-app-store.svg" alt="Download Afterglow for iPhone on the App Store" width="158" height="48" /></a>
+&nbsp;
+<a href="https://apps.apple.com/us/app/id6836620328?platform=mac"><img src="./docs/mac-app-store.svg" alt="Download Afterglow on the Mac App Store" width="158" height="48" /></a>
+
 <br />
 
 | `Peach` | `Coral` | `Rose` | `Lavender` | `Twilight` |
@@ -294,7 +298,7 @@ See the complete [evaluation contract](./ml/evaluation/README.md).
 ## Deployment
 
 - **Public website:** [afterglow.jonzhang.dev](https://afterglow.jonzhang.dev/)
-- **iPhone and Mac:** [native builds from the repository](./apps/ios/README.md), public distribution pending
+- **iPhone and Mac:** [U.S. App Store downloads](#afterglow-on-iphone-and-mac) and [native builds from the repository](./apps/ios/README.md)
 - **Local:** Docker Compose or native processes
 - **AWS-ready:** ECS Fargate, RDS PostgreSQL, ElastiCache Redis, private S3, ECR, CloudWatch, and Terraform
 

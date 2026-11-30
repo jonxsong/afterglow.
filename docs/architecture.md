@@ -1,6 +1,6 @@
 # Architecture
 
-Afterglow has a hosted forecast service and a separate self-hosted stack. The public website is a statically exported Next.js application served by the Site Worker. The same worker serves native SwiftUI clients for iPhone and Mac, which are pending public distribution. It validates live weather from Open-Meteo or 7Timer and computes the heuristic forecast. The web client renders the sky and compares photos in the browser, with an optional OpenAI reading through the worker.
+Afterglow has a hosted forecast service and a separate self-hosted stack. The public website is a statically exported Next.js application served by the Site Worker. The same worker serves native SwiftUI clients for iPhone and Mac, available on the U.S. App Store. It validates live weather from Open-Meteo or 7Timer and computes the heuristic forecast. The web client renders the sky and compares photos in the browser, with an optional OpenAI reading through the worker.
 
 The full self-hosted profile is a FastAPI modular monolith. FastAPI owns location lookup,
 forecast generation, immutable prediction snapshots, photo validation, and evaluation.

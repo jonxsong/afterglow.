@@ -61,6 +61,6 @@ In the repository’s `apple-distribution` environment, restrict deployments to 
 
 Run **Upload signed Apple builds to TestFlight** from GitHub Actions. Check each build’s processing status in App Store Connect before assigning it to internal testers.
 
-## Enable the website download links
+## Website download links
 
-After confirming a public listing opens in the App Store, set `NEXT_PUBLIC_IPHONE_APP_STORE_LIVE=1` for iPhone or `NEXT_PUBLIC_MAC_APP_STORE_LIVE=1` for Mac when building and deploying the website. Each flag replaces its platform’s **Coming soon** label with the official download badge and store link.
+The website and GitHub README link directly to the U.S. iPhone and Mac App Store pages. When updating a storefront URL, keep both links in sync and verify that the Mac link opens the Mac product page.
